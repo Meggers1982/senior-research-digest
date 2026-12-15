@@ -1,6 +1,6 @@
 # Topic demand for the focus rotation
 
-Generated: 2026-12-08T03:16:09.221403+00:00
+Generated: 2026-12-15T11:03:44.787268+00:00
 Google Trends, geo US, window today 12-m. Values are Google's relative 0-100 interest index, not search counts — a large percentage rise from a low base is still a low base. Read **vs last year** first: the 8-week change cannot tell a seasonal dip from a real decline, and Google revises its most recent weeks upward, so short-window comparisons skew negative.
 
 ## Current rotation, by change in search interest
